@@ -1,359 +1,79 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Point Albania | Discover Albania</title>
-
-<meta name="description" content="Discover Albania - beaches, mountains, culture and unforgettable travel experiences.">
-
-<link rel="stylesheet" href="style.css">
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Albania Travel Guide | Beaches, Alps & Culture | Point Albania</title>
+  <meta name="description" content="Plan your Albania trip with practical guides to the Albanian Riviera, Alps, historic cities, transport and local experiences.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://pointalbania.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Discover Albania | Point Albania">
+  <meta property="og:description" content="Explore Albania's beaches, mountains, historic towns and local experiences. Start planning your trip.">
+  <meta property="og:url" content="https://pointalbania.com/">
+  <meta name="theme-color" content="#f7f6f1">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "TravelGuide",
+    "name": "Point Albania",
+    "url": "https://pointalbania.com/",
+    "description": "Travel inspiration and practical information for exploring Albania."
+  }
+  </script>
+  <style>
+    :root{--ink:#17352f;--muted:#64736d;--green:#176b54;--cream:#f7f6f1;--white:#fff;--line:#e5e9e3;--gold:#e8b85b}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:var(--cream);line-height:1.6}a{color:inherit}img{max-width:100%;display:block}
+    .wrap{width:min(1120px,calc(100% - 40px));margin:auto}.site-header{background:rgba(255,255,255,.96);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}.header-inner{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}.logo{text-decoration:none;font-size:1.28rem;font-weight:800;letter-spacing:-.04em}.logo .flag{margin-right:7px}.logo .point{color:var(--green)}nav{display:flex;gap:24px;flex-wrap:wrap}nav a{text-decoration:none;color:#41564e;font-size:.94rem;font-weight:600}nav a:hover,.text-link:hover{color:var(--green)}
+    .hero{min-height:530px;display:grid;align-items:center;color:white;background:linear-gradient(90deg,rgba(9,34,29,.78),rgba(9,34,29,.24)),url('images/beaches.jpg') center/cover no-repeat}.hero-content{padding:88px 0;max-width:700px}.eyebrow{text-transform:uppercase;letter-spacing:.15em;font-weight:700;font-size:.78rem;color:#f5d28b}.hero h1{font-size:clamp(2.7rem,7vw,5.4rem);line-height:1.02;letter-spacing:-.055em;margin:16px 0}.hero p{font-size:1.15rem;max-width:610px;color:#f1f4ef}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-block;padding:12px 20px;border-radius:7px;background:var(--gold);color:#17352f;text-decoration:none;font-weight:800}.btn-ghost{display:inline-block;padding:11px 19px;border:1px solid rgba(255,255,255,.8);border-radius:7px;color:white;text-decoration:none;font-weight:700}
+    section{padding:76px 0}.section-head{max-width:680px;margin-bottom:30px}.kicker{color:var(--green);font-weight:800;text-transform:uppercase;letter-spacing:.12em;font-size:.76rem}.section-head h2{font-size:clamp(2rem,4vw,3rem);line-height:1.12;letter-spacing:-.04em;margin:8px 0 12px}.section-head p,.about-copy{color:var(--muted);margin:0}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.card{background:var(--white);border:1px solid var(--line);border-radius:12px;overflow:hidden;box-shadow:0 8px 24px rgba(25,55,45,.04)}.card img{width:100%;height:220px;object-fit:cover;background:#dfe8df}.card-body{padding:20px}.card h3{margin:0 0 8px;font-size:1.25rem}.card p{color:var(--muted);margin:0 0 12px}.text-link{font-weight:800;color:var(--green);text-decoration:none}
+    .about-band{background:#eaf0e9}.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:28px}.feature{padding:22px;background:rgba(255,255,255,.8);border:1px solid #dce6dc;border-radius:10px}.feature h3{margin:0 0 7px}.feature p{margin:0;color:var(--muted)}.plan-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.plan{border-top:3px solid var(--green);padding:18px 18px 20px;background:white;border-radius:0 0 10px 10px}.plan h3{margin:0 0 8px}.plan p{color:var(--muted);margin:0}.contact{background:#17352f;color:white}.contact .section-head p{color:#d0ddd5}.contact-box{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}.contact a{color:#f5d28b}.site-footer{padding:24px 0;background:#102923;color:#d0ddd5;font-size:.9rem}.footer-inner{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}.site-footer p{margin:0}
+    @media(max-width:760px){.header-inner{padding:14px 0;align-items:flex-start;flex-direction:column;gap:10px}nav{gap:13px}.hero{min-height:480px}.cards,.feature-grid,.plan-grid{grid-template-columns:1fr}.card img{height:230px}section{padding:58px 0}}
+  </style>
 </head>
-
-
 <body>
-
-
-<header>
-
-    <div class="logo">
-        <span class="flag">🇦🇱</span>
-        <span class="point">Point</span>
-        <span class="albania">Albania</span>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="logo" href="#home" aria-label="Point Albania home"><span class="flag" aria-hidden="true">🇦🇱</span><span class="point">Point</span> Albania</a>
+      <nav aria-label="Main navigation">
+        <a href="#home">Home</a><a href="#destinations">Where to go</a><a href="#plan">Plan your trip</a><a href="#experiences">Things to do</a><a href="#contact">Contact</a>
+      </nav>
     </div>
-
-
-    <nav>
-        <a href="#">Home</a>
-        <a href="#">Destinations</a>
-        <a href="#">Experiences</a>
-        <a href="#">Culture</a>
-        <a href="#">Contact</a>
-    </nav>
-
-</header>
-
-
-
-
-<section class="hero">
-
-    <div class="hero-content">
-
-        <h1>
-            Discover Albania
-        </h1>
-
-        <p>
-            Discover Albania's hidden gems, from the turquoise waters of the Riviera to the majestic peaks of the Albanian Alps.
-        </p>
-
-
-        <div class="hero-buttons">
-
-            <a class="btn" href="#">
-                Start Your Journey
-            </a>
-
-            <a class="btn-outline" href="#">
-                Destinations
-            </a>
-
+  </header>
+  <main>
+    <section class="hero" id="home">
+      <div class="wrap hero-content">
+        <span class="eyebrow">Your guide to Albania</span>
+        <h1>Discover Albania, one place at a time.</h1>
+        <p>Find inspiration for your trip—from the clear waters of the Riviera to mountain trails, welcoming villages and historic towns.</p>
+        <div class="actions"><a class="btn" href="#destinations">Explore destinations</a><a class="btn-ghost" href="#plan">Start planning</a></div>
+      </div>
+    </section>
+    <section aria-label="Trip planning shortcuts" style="padding:24px 0;background:#fff;border-bottom:1px solid #e5e9e3">
+      <div class="wrap" style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap">
+        <a class="text-link" href="#destinations">Where to go →</a><a class="text-link" href="#plan">Getting here →</a><a class="text-link" href="#plan">Getting around →</a><a class="text-link" href="#plan">Where to stay →</a><a class="text-link" href="https://iliria98.com/en/convert" target="_blank" rel="noopener noreferrer">Currency converter →</a>
+      </div>
+    </section>
+    <section id="destinations">
+      <div class="wrap">
+        <div class="section-head"><span class="kicker">Find your next stop</span><h2>Places to explore in Albania</h2><p>Coast, mountains and heritage come together in a country full of memorable places. Start with these highlights as you plan your route.</p></div>
+        <div class="cards">
+          <article class="card"><img src="images/beaches.jpg" alt="Albanian Riviera coastline and clear blue sea" loading="lazy"><div class="card-body"><h3>Ksamil & the Albanian Riviera</h3><p>Explore beaches, coastal villages and the turquoise waters of southern Albania.</p><a class="text-link" href="#plan">Plan a coastal trip →</a></div></article>
+          <article class="card"><img src="images/mountains.jpg" alt="Mountain scenery in the Albanian Alps" loading="lazy"><div class="card-body"><h3>Theth & the Albanian Alps</h3><p>Discover mountain landscapes, hiking routes and traditional villages in the north.</p><a class="text-link" href="#plan">Plan a mountain trip →</a></div></article>
+          <article class="card"><img src="images/culture.jpg" alt="Historic architecture in an Albanian heritage town" loading="lazy"><div class="card-body"><h3>Berat & Gjirokastër</h3><p>Visit historic streets, castles and UNESCO-listed heritage in two distinctive cities.</p><a class="text-link" href="#culture">Explore Albanian culture →</a></div></article>
         </div>
-
-    </div>
-
-</section>
-
-
-
-
-
-<section class="destinations">
-
-<h2 class="title">
-Top Destinations in Albania
-</h2>
-
-
-<div class="cards">
-
-
-<div class="card">
-
-<img src="images/beaches.jpg">
-
-<h3>
-Ksamil & Albanian Riviera
-</h3>
-
-<p>
-Crystal clear waters, beautiful beaches and Mediterranean views.
-</p>
-
-</div>
-
-
-
-
-<div class="card">
-
-<img src="images/mountains.jpg">
-
-<h3>
-Theth & Albanian Alps
-</h3>
-
-<p>
-Mountain adventures, hiking trails and traditional villages.
-</p>
-
-</div>
-
-
-
-
-<div class="card">
-
-<img src="images/culture.jpg">
-
-<h3>
-Berat & Gjirokaster
-</h3>
-
-<p>
-Historic cities, castles and Albanian traditions.
-</p>
-
-</div>
-
-
-</div>
-
-</section>
-
-
-
-
-
-
-<section class="about">
-
-<h2>
-Why Albania?
-</h2>
-
-
-<p class="about-text">
-A unique destination where the Mediterranean coast, mountains and ancient history come together.
-</p>
-
-
-<div class="about-cards">
-
-
-<div class="about-item">
-
-<h3>
-🌊 Riviera
-</h3>
-
-<p>
-Turquoise beaches, hidden bays and beautiful coastal villages.
-</p>
-
-</div>
-
-
-
-<div class="about-item">
-
-<h3>
-⛰️ Mountains
-</h3>
-
-<p>
-Explore the Albanian Alps, Theth and Valbona.
-</p>
-
-</div>
-
-
-
-<div class="about-item">
-
-<h3>
-🏛️ Culture
-</h3>
-
-<p>
-Discover castles, UNESCO cities and ancient traditions.
-</p>
-
-</div>
-
-
-</div>
-
-</section>
-
-
-
-
-
-
-<section class="about">
-
-<h2>
-Plan Your Trip
-</h2>
-
-
-<p class="about-text">
-Everything you need to start your Albanian adventure.
-</p>
-
-
-
-<div class="about-cards">
-
-
-<div class="about-item">
-
-<h3>
-☀️ Best Time to Visit
-</h3>
-
-<p>
-Summer is perfect for beaches, while spring and autumn are ideal for exploring nature and cities.
-</p>
-
-</div>
-
-
-
-
-<div class="about-item">
-
-<h3>
-✈️ How to Travel
-</h3>
-
-<p>
-Arrive through Tirana International Airport and explore Albania by car, bus or tours.
-</p>
-
-</div>
-
-
-
-
-<div class="about-item">
-
-<h3>
-🏨 Where to Stay
-</h3>
-
-<p>
-Choose from seaside hotels, mountain guesthouses and historic accommodations.
-</p>
-
-</div>
-
-
-</div>
-
-</section>
-
-
-
-
-
-
-
-<section class="about">
-
-
-<h2>
-Contact Point Albania
-</h2>
-
-
-<p class="about-text">
-Plan your visit, discover Albania and get travel information from our team.
-</p>
-
-
-
-<div class="about-cards">
-
-
-<div class="about-item">
-
-<h3>
-📧 Email
-</h3>
-
-<p>
-info@pointalbania.com
-</p>
-
-</div>
-
-
-
-<div class="about-item">
-
-<h3>
-📍 Location
-</h3>
-
-<p>
-Albania
-</p>
-
-</div>
-
-
-
-<div class="about-item">
-
-<h3>
-📱 Follow Us
-</h3>
-
-<p>
-Instagram • Facebook • YouTube
-</p>
-
-</div>
-
-
-
-</div>
-
-
-</section>
-
-
-
-
-
-
-<footer>
-
-<p>
-© 2026 Point Albania. All rights reserved.
-</p>
-
-</footer>
-
-
-
+      </div>
+    </section>
+    <section class="about-band" id="experiences">
+      <div class="wrap"><div class="section-head"><span class="kicker">A country of contrasts</span><h2>Why visit Albania?</h2><p>Combine a seaside escape with mountain scenery and centuries of history—all in one trip.</p></div>
+        <div class="feature-grid"><article class="feature"><h3>🌊 The Riviera</h3><p>Spend time by the sea, discover quiet bays and enjoy the character of coastal villages.</p></article><article class="feature"><h3>⛰️ The mountains</h3><p>Explore the Albanian Alps, including the landscapes and villages around Theth and Valbona.</p></article><article class="feature" id="culture"><h3>🏛️ History & culture</h3><p>Experience historic towns, castles, local traditions and Albania's rich cultural heritage.</p></article></div>
+      </div>
+    </section>
+    <section id="plan"><div class="wrap"><div class="section-head"><span class="kicker">Make it a real trip</span><h2>Plan your visit</h2><p>A few practical starting points for organizing an Albania adventure. Check current local information before you travel.</p></div>
+      <div class="plan-grid"><article class="plan"><h3>When to visit</h3><p>Summer suits beach trips; spring and autumn can be pleasant for exploring cities and nature.</p></article><article class="plan"><h3>Getting here</h3><p>Start with Tirana International Airport and check your onward connection before booking.</p></article><article class="plan"><h3>Getting around</h3><p>Compare car hire, buses and local tours. Travel times can vary, so plan routes ahead.</p></article><article class="plan"><h3>Where to stay</h3><p>Choose between seaside stays, city hotels and guesthouses near mountain routes.</p></article><article class="plan"><h3>Money & exchange</h3><p>Albania uses the lek (ALL). Check Iliria ’98’s current indicative rates; the rate at the exchange office may differ.</p><a class="text-link" href="https://iliria98.com/en/convert" target="_blank" rel="noopener noreferrer">Open currency converter →</a></article><article class="plan"><h3>Travel responsibly</h3><p>Respect local communities and nature, follow posted guidance, and check current conditions before outdoor activities.</p></article></div>
+    </div></section>
+    <section class="contact" id="contact"><div class="wrap contact-box"><div class="section-head"><span class="kicker">Get in touch</span><h2>Planning a trip?</h2><p>Contact Point Albania for travel information and inspiration.</p></div><a class="btn" href="mailto:info@pointalbania.com">Email info@pointalbania.com</a></div></section>
+  </main>
+  <footer class="site-footer"><div class="wrap footer-inner"><p>© 2026 Point Albania. All rights reserved.</p><p>Discover Albania • Travel • Nature • Culture</p></div></footer>
 </body>
-
 </html>
